@@ -16,7 +16,6 @@ A Suite is the Mesh record of one orbtest snapshot suite in one product reposito
 | Tag | `#ot/suite` |
 | Naming | `(Suite) NNN <suite name>.md` |
 | Location | `Mesh/Types/Suites/` |
-| Archive | `Mesh/Archive/Suites/` |
 | Key | `suite-id` and `product-root`: one Suite per suite id per product root |
 | Written by | The `suites` workflow creates it. The `record_suite` skill rewrites it and sets its status. |
 

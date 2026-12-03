@@ -1,3 +1,11 @@
+# 0.11.2
+
+- No archive folders (NUU Flint Task 1362). `folders:` has no `Mesh/Archive/<Plural>/` entry (5 entries removed), and the five type files have no `Archive` row. An archived artifact stays in its folder.
+- The migration `mig-ot-0.11.1-to-0.11.2` removes the `Archive` row from the five installed type files. It moves no artifact: the Flint migration `flint-0.7.0-to-0.8.0` moves the old files of `Mesh/Archive/`.
+- The shard installs no dashboard (NUU Flint Task 1375). `install:` has no entry for `Mesh/(Dashboard) Tests.md`, and the payload `install/inst-ot-dashboard_tests.md` is deleted. An install of this version deletes an installed `(Dashboard) Tests.md` that has no change. A changed copy stays, and the lock record stops listing it. No init, skill, workflow, template, or knowledge file names the dashboard now.
+
+---
+
 # 0.11.1
 
 - One workflow for each mode (NUU Orbh Task 748). Each headless workflow is merged into its workflow as `> [!headless]` callouts at the end of each stage: `init`, `stories`, `tasks`, `gaps`, `repair`, `suites`, `behaviour`, and `heal`. The headless init is the section `# Headless` of the init: the behaviour exception headless, the version handshake headless, what changes, the worker lock headless, the Orbh interface keys, the phase values, and the questions and results. The stages, the commands, and the checkpoints of each mode do not change.

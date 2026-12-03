@@ -16,7 +16,6 @@ A Test is the Mesh record of one UI test or one behaviour spec in one product re
 | Tag | `#ot/test` |
 | Naming | `(Test) NNN <name>.md`, with the task `name` from `flint orbtest task show`, or the spec `name` from `flint orbtest behaviour show` |
 | Location | `Mesh/Types/Tests/` |
-| Archive | `Mesh/Archive/Tests/` |
 | Key | `layer`, `test-id`, and `product-root`: one Test per task id or spec id per product root |
 | Written by | UI: the `tasks` workflow, and the `add_negative_control` skill; the `record_run`, `record_story`, and `add_check` skills update it. Behaviour: the `behaviour` and `audit` workflows; the `heal` workflow and the `record_story` skill update it. |
 

@@ -40,7 +40,6 @@ Always name the layer. "A test" alone is not clear: say "a UI test" or "a behavi
 | The human | Reads the evidence of a run. | `.local/runs/<run-id>/report.html`, the `report <path>` line that `run`, `snapshot`, and `behaviour run` print |
 | The human | Reads the configuration without an agent. | `flint orbtest page --root <product-root> --open` |
 | The human | Reads the criterion states of both layers. | `flint orbtest coverage --root <product-root>` |
-| The human | Reads coverage and status across products. | `(Dashboard) Tests` |
 
 ## Boundary
 
@@ -464,12 +463,6 @@ The skills are atomic. [[dev-sk-ot-add_negative_control]] follows the first conf
 ## Artifact Numbers
 
 `flint helper type newnumber <Type>` is not safe across concurrent sessions. Mint the number right before you write the file, and check that no file with that number exists. When another session works on the same type, agree a range by message first.
-
-## Dashboards
-
-| Dashboard | Purpose | Maintained by |
-|-----------|---------|---------------|
-| `(Dashboard) Tests.md` | Tests of both layers by story, uncovered criteria, tests without a story, recent runs, suites, and releases, each with its product root. It reads the Mesh only: a criterion is covered there when a confirmed `(Test)` lists it. `flint orbtest coverage` is the source of truth for criterion states. | DataviewJS |
 
 ## Scripts
 

@@ -35,7 +35,7 @@ Every file of the shard. The installer copies the source files without the `dev-
 
 ```
 Shards/(Source Local) Orbtest/
-  shard.yaml                              # Version 0.11.1; types Test, Run, Story, Suite, Release; the dashboard; the folders
+  shard.yaml                              # Version 0.11.2; types Test, Run, Story, Suite, Release; the folders
   README.md                               # This file
   RELEASE.md                              # Release notes per version
   dev-init-ot.md                          # Two layers, operating model, boundary with the behaviour exception, safety, version handshake, Products table rule, layout, terms, lifecycles, behaviour states, commands of both layers, worker lock; the section # Headless: the behaviour exception headless, what changes, the worker lock headless, reporting keys, phase values, questions and results
@@ -78,7 +78,6 @@ Shards/(Source Local) Orbtest/
     type-ot-story.md                      # → (Type) Story (Orbtest Shard).md
     type-ot-suite.md                      # → (Type) Suite (Orbtest Shard).md
     type-ot-release.md                    # → (Type) Release (Orbtest Shard).md
-    inst-ot-dashboard_tests.md            # → Mesh/(Dashboard) Tests.md, mode once
   scripts/
     dev-lint.js                           # flint shard ot lint: every `flint orbtest` command in the shard exists in the CLI
 ```
@@ -137,3 +136,4 @@ Decisions made by the headless sessions that wrote 0.9.0 and 0.9.1 on 2026-09-24
 | 0.11.0: the `behaviour` workflow may add a Products row (Stage 2), as the `init` workflow does. | A product can start with behaviour tests only, and the `init` workflow asks for a UI platform. |
 | 0.11.0: the examples are generic: a web app (`../Repos/app/apps/my-app`), a CLI app with the home variable `APP_HOME` (spec `app.home.example`, environments `app-scratch` and `app-remote`), a desktop app, and another machine (`build-box`, `ci@build-box`). The safety rules name the real state of any product, and the Flint paths that the guard protects only as a note. This replaces the row "Every example is NUU Onyx". | The operator asked on 2026-09-27 for a shard that reads for any product, not only for the products of NUU. |
 | 0.11.1: one workflow for each mode. The headless twins and the headless init are merged into `> [!headless]` callouts at the end of each stage and the section `# Headless` of the init. Each workflow and skill loads the shard with `start ot` in both modes. This replaces the row on the headless twins, and the headless start of the 0.9.2 row. | NUU Orbh Task 748 removes the headless files. After a compaction, the agent reads only the stage that the hint line `read:` names, so each callout is complete for its stage. The mode comes from the Orbh session. |
+| 0.11.2: the shard installs no dashboard. `install:` is gone, and `install/inst-ot-dashboard_tests.md` is deleted. The rows above that name the dashboard are the history of before. | The decision of Nathan in NUU Flint Task 1375: no shard installs a `(Dashboard)` file. An install of 0.11.2 deletes an unchanged `(Dashboard) Tests.md` (NUU Flint Task 1371). `flint orbtest coverage` gives the criterion states of each product. |

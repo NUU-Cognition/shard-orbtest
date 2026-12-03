@@ -16,7 +16,6 @@ A Story is the Mesh record of one orbtest story in one product repository. It co
 | Tag | `#ot/story` |
 | Naming | `(Story) NNN <story name>.md`, with the story `name` from `flint orbtest story show` |
 | Location | `Mesh/Types/Stories/` |
-| Archive | `Mesh/Archive/Stories/` |
 | Key | `story-id` and `product-root`: one Story per story id per product root |
 | Written by | The `record_story` skill writes the copied parts. Workflows add Task Log and Notes lines only. |
 

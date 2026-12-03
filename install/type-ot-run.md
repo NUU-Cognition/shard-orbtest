@@ -16,7 +16,6 @@ A Run is the Mesh record of one orbtest task run directory. It copies the outcom
 | Tag | `#ot/run` |
 | Naming | `(Run) NNN <basename of product root> <run-id>.md` |
 | Location | `Mesh/Types/Runs/` |
-| Archive | `Mesh/Archive/Runs/` |
 | Key | `run-id` and `product-root`: one Run per task run directory |
 | Written by | The `record_run` skill only |
 

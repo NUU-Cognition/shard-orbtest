@@ -16,7 +16,6 @@ A Release is the Mesh record that one commit of one product passed every orbtest
 | Tag | `#ot/release` |
 | Naming | `(Release) NNN <basename of product root> <short commit>.md` |
 | Location | `Mesh/Types/Releases/` |
-| Archive | `Mesh/Archive/Releases/` |
 | Key | `commit` and `product-root`: at most one Release per commit per product root |
 | Written by | The `record_release` skill only. The `record_run` and `record_suite` skills can set `disputed`. |
 
